@@ -1,0 +1,10 @@
+.header nav {
+  display: flex;
+  gap: 15px;
+}
+
+.footer {
+  margin-top: 40px;
+  text-align: center;
+  color: gray;
+}
